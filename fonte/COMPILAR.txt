@@ -1,0 +1,6 @@
+﻿Código do instalador para .NET Framework 4.5 ou superior no Windows.
+O arquivo dados.zip contém só a localização, o ícone e as instruções de adaptação dos arquivos do jogo. Esses dados já estão incorporados ao instalador.
+
+Para compilar novamente, use o comando abaixo no Prompt de Comando na pasta fonte.
+
+%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /optimize+ /codepage:65001 /r:System.Web.Extensions.dll /r:System.IO.Compression.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll /resource:dados.zip,dados.zip /target:winexe /out:GravityCircuit-PTBR.exe Tradutor.cs
