@@ -1,0 +1,62 @@
+GRAVITY CIRCUIT  /  PORTUGUÊS DO BRASIL
+Tradução não oficial 1.0  •  Steam para Windows 64 bits
+Jogo 1.2.2  •  build 23498764  •  31/05/2026
+
+PARA JOGAR
+
+Se o jogo já abriu em português, basta continuar usando o botão Jogar da Steam.
+Guarde este pacote para verificar, reinstalar ou remover a tradução.
+
+O português brasileiro é uma opção própria no jogo. Os idiomas originais continuam
+disponíveis. Para trocar, procure Idioma do jogo nas opções do sistema. No seletor
+de idiomas, procure PORTUGUÊS BR com a bandeira brasileira. Nas opções, procure PT-BR.
+
+INSTALAR DE NOVO
+
+1. Feche o Gravity Circuit e extraia o ZIP em uma pasta.
+2. Abra GravityCircuit-PTBR.exe. O utilitário procura a instalação da Steam.
+   Se precisar, clique em Procurar e selecione o executável dentro da pasta
+   Gravity Circuit\win64_steam.
+3. Clique em Instalar PT-BR. Quando a conferência terminar, abra o jogo pela Steam.
+
+O instalador é local e não assinado digitalmente. Não pede senha, internet nem
+permissão de administrador. A pasta fonte contém os arquivos para auditoria.
+
+VERIFICAR OU REMOVER
+
+Use Verificar para conferir os 59 arquivos do pacote. Para desinstalar, feche
+o jogo, clique em Remover PT-BR e confirme. Se outro mod alterou algum arquivo,
+a operação para antes de sobrescrevê-lo ou removê-lo. Não apague a pasta do jogo.
+
+Se a Steam anunciar uma atualização, remova a tradução antes de atualizar.
+Os ajustes de interface são específicos deste build. Caso o jogo já tenha sido
+atualizado e abra com erros, remova a tradução e use uma versão compatível.
+Verificar a integridade dos arquivos na Steam não remove arquivos do AppData.
+
+O QUE MUDA
+
+O pacote cobre os 19 grupos de texto do jogo, com 2.563 entradas. Inclui campanha,
+diálogos opcionais, tutoriais, menus, golpes, chips, pinturas, desafios, compêndio,
+simulações e descrições do editor. Os cargos e agradecimentos nos créditos e textos
+avulsos da interface também foram adaptados.
+
+Nomes próprios, nomes físicos dos botões e alguns termos de jogos foram mantidos
+quando apropriado. A localização é textual. Não altera áudio, logotipos, imagens
+de cenário, mapas de usuários, textos da loja nem conquistas no cliente Steam.
+
+O instalador lê GravityCircuit.exe e cria as adaptações de interface com base
+na sua cópia. Não escreve na pasta da Steam. Os arquivos da tradução ficam em
+%APPDATA%\Gravity Circuit\content e %APPDATA%\Gravity Circuit\lua.
+Não edita profile, userconfig ou usergenerated. O próprio jogo pode salvar
+a escolha de idioma junto com as outras preferências.
+
+CONFERÊNCIA
+
+Foram verificadas as chaves, a leitura das tabelas Lua e CSV, os marcadores de
+controle e a integridade dos arquivos. Três marcações de cor com erro no inglês
+foram corrigidas. O jogo abriu em português no PC de destino. A campanha inteira
+não foi testada em tela. Se encontrar uma fala cortada, uma captura de tela e o
+nome da fase ajudam a localizar o trecho.
+
+Gravity Circuit pertence aos respectivos titulares. Esta tradução independente
+foi preparada para uso com a sua cópia instalada do jogo.
