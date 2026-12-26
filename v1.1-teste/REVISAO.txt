@@ -1,0 +1,39 @@
+﻿GRAVITY CIRCUIT   /   TRADUÇÃO PT-BR 1.1
+
+Conferência do conteúdo da tradução
+
+Tabela                             Entradas Alteradas*
+bestiaryData                            177          8
+bossIntroStrings                         11          0
+bossRushUpdateStrings                   181         25
+buttonLabelStrings                       35          4
+buttonLabelStringsM                      21          4
+buttonLabelStringsN                      21          4
+buttonLabelStringsS                      21          4
+challengesData                          111         12
+characterNames                           33          1
+cinematicsStrings                        16          3
+configStrings                           399         20
+equipStrings                            153         32
+extraStrings                              6          0
+gameOverStrings                           9          0
+mapEditorDescriptorStrings              130         17
+missionStrings                          665         59
+npcStrings                              302         20
+shopStrings                             241         11
+tutorialStrings                          31          6
+TOTAL                                  2563        230
+
+* A última coluna conta as entradas cujo texto foi alterado desde a 1.0.
+Cada entrada conta uma vez, mesmo aparecendo nos formatos Lua e CSV.
+Os cabeçalhos internos estão fora da contagem.
+
+Foram preservados os identificadores, a ordem e os marcadores de controle.
+Nenhum dos 2.563 valores está vazio. Não encontrei falas inteiras em inglês
+nas tabelas. Nomes próprios, alguns termos técnicos, o comando simulado
+da tela de derrota e nomes físicos de botões como START e SELECT foram mantidos.
+
+Esta contagem não confirma a cobertura de todos os textos do jogo.
+Não inclui textos embutidos em imagens ou em outros scripts. O rótulo
+VERSION no canto da tela inicial, por exemplo, não aparece nessas tabelas.
+Use Comparar para conferir as chaves do pacote contra sua cópia do jogo.

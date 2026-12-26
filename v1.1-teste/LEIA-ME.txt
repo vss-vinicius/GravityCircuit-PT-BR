@@ -1,0 +1,59 @@
+﻿GRAVITY CIRCUIT    /    PORTUGUÊS DO BRASIL    /    1.1 PARA TESTE
+Steam para Windows 64 bits · Jogo 1.2.2 · Build 23498764
+
+COMO ATUALIZAR OU INSTALAR
+
+1. Feche o Gravity Circuit. Se já usa a tradução 1.0, mantenha-a instalada.
+2. Clique com o botão direito no ZIP e escolha Extrair tudo. Abra a pasta extraída.
+3. Dê dois cliques em Instalar.cmd. Ele usa o compilador do .NET Framework
+   do Windows para criar GravityCircuit-PTBR-1.1.exe nesta mesma pasta e abri-lo.
+   O código está em fonte. Não é preciso instalar o Visual Studio.
+4. Se o instalador não localizar o jogo, clique em Procurar e selecione
+   Gravity Circuit\win64_steam\GravityCircuit.exe na biblioteca da Steam.
+5. Clique em Atualizar PT-BR ou, se for a primeira vez, em Instalar PT-BR.
+   Aguarde a confirmação. Inicie o jogo pela Steam.
+
+Quando quiser abrir o utilitário de novo, use GravityCircuit-PTBR-1.1.exe.
+O programa não é assinado digitalmente. Se o Windows não encontrar o compilador
+do .NET Framework 4.x ou exibir um erro de compilação, a instalação não começa.
+
+O QUE CONFERIR NO JOGO
+
+Em Opções, na aba da engrenagem, vá até Idioma do jogo. Mude para outro idioma
+e volte ao português. A versão 1.1 tenta exibir a bandeira do Brasil em pixel art
+entre as setas, no lugar de PT-BR. A bandeira grande do seletor inicial continua
+a mesma. Confira se as setas e a seleção de outros idiomas permanecem normais.
+
+A rotina de desenho foi testada em Lua com menus simulados. O instalador ainda
+não foi compilado no Windows e a posição real precisa ser conferida no jogo.
+Se o menu usar uma forma de desenho diferente, o rótulo PT-BR pode continuar
+visível. Se o instalador não identificar a rotina, ele para antes de gravar.
+
+REVISÃO DOS TEXTOS
+
+Foram revisadas as 2.563 entradas e alterados 230 textos. Veja REVISAO.txt.
+O botão Comparar tenta ler as tabelas em inglês da sua cópia do jogo e compará-las
+com as do pacote. Ele mostra chaves ausentes, textos iguais e possíveis locais do
+rótulo VERSION. Textos iguais podem ser nomes próprios ou nomes de botões.
+A comparação é local. Nenhum arquivo é enviado. Use Ctrl+A e Ctrl+C para copiar
+o relatório se desejar.
+
+VERIFICAR, REMOVER OU VOLTAR À VERSÃO 1.0
+
+Verificar confere os 59 arquivos da tradução, sem avaliar o desenho em tela.
+Para remover a tradução, feche o jogo e use Remover PT-BR neste instalador.
+Para voltar à versão 1.0, remova a 1.1 pelo utilitário novo e só depois reinstale
+a versão anterior. O instalador antigo não reconhece os arquivos da versão 1.1.
+A versão 1.0 está em https://github.com/vss-vinicius/GravityCircuit-PT-BR/releases/tag/v1.0
+
+Os arquivos ficam em %APPDATA%\Gravity Circuit\content e %APPDATA%\Gravity Circuit\lua.
+O instalador lê o executável da Steam e cria as adaptações a partir da sua cópia.
+Ele não modifica a pasta da Steam, os saves ou as fases criadas por você.
+Se outro mod tiver alterado um dos arquivos previstos, ele interrompe a operação.
+Remova o pacote antes de atualizar o jogo para uma versão diferente.
+
+Se a bandeira não aparecer, uma captura da opção e o arquivo abaixo ajudam a
+identificar o desenho usado pelo seu jogo. Não é preciso compartilhar saves.
+%APPDATA%\Gravity Circuit\lua\ui\menus\items\languageChoiceSubheader.lua
+
+Tradução independente. Gravity Circuit pertence aos respectivos titulares.
