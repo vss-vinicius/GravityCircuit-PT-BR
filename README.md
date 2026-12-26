@@ -2,7 +2,7 @@
 
 **Jogue Gravity Circuit em português do Brasil.** A tradução não oficial 1.0 adiciona o português ao seletor de idiomas do jogo e mantém os idiomas originais disponíveis.
 
-**[↓ Baixar o instalador 1.0 para Windows](https://github.com/vss-vinicius/GravityCircuit-PT-BR/raw/refs/heads/main/GravityCircuit-PTBR.exe)** · [Pacote completo em ZIP](https://github.com/vss-vinicius/GravityCircuit-PT-BR/raw/refs/heads/main/GravityCircuit-PTBR-v1.0.zip) · [Relatar um problema](https://github.com/vss-vinicius/GravityCircuit-PT-BR/issues/new)
+**[↓ Baixar o instalador 1.0 para Windows](https://github.com/vss-vinicius/GravityCircuit-PT-BR/releases/download/v1.0/GravityCircuit-PTBR.exe)** · [Pacote completo em ZIP](https://github.com/vss-vinicius/GravityCircuit-PT-BR/releases/download/v1.0/GravityCircuit-PTBR-v1.0.zip) · [Notas da versão](https://github.com/vss-vinicius/GravityCircuit-PT-BR/releases/tag/v1.0) · [Relatar um problema](https://github.com/vss-vinicius/GravityCircuit-PT-BR/issues/new)
 
 **Compatibilidade** — Gravity Circuit **1.2.2, build 23498764**, da Steam para Windows 64 bits. Requer o jogo instalado e o .NET Framework 4.5 ou superior.
 
